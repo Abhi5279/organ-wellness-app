@@ -1,0 +1,22 @@
+{
+  "name": "organ-wellness-app",
+  "version": "1.0.0",
+  "description": "Evidence-based multi-organ wellness recommendation system",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node test/scoring.test.js && node test/endpoints.test.js",
+    "test:scoring": "node test/scoring.test.js",
+    "test:endpoints": "node test/endpoints.test.js",
+    "seed": "node seed/seedRunner.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^8.3.0"
+  }
+}
